@@ -1,6 +1,6 @@
-# Tattva
+<h1> Tattva </h1> <h4> Technology and tools that value autonomy </h4> 
 
-Technology and tools that value autonomy : lightweight Linux desktop environments, Wayland shells, glassmorphism effects, and terminal utilities.
+- lightweight Linux desktop environments, Wayland shells, glassmorphism effects, and terminal utilities.
 
 ## Projects
 
