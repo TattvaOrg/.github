@@ -4,6 +4,7 @@
 
 ## Projects
 
+- **[Rook](https://github.com/TattvaOrg/Rook)** - Progrimming language helps to handle roost OS.
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid effect and glassmorphism for Niri
 - **[dew](https://github.com/TattvaOrg/dew)** - Liquid glass desktop shell for Lniri
 - **[agility-shell](https://github.com/TattvaOrg/agility-shell)** - Lightweight, customizable desktop shell for Wayland
