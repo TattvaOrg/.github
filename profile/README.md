@@ -6,6 +6,7 @@
 
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid effect and glassmorphism for Niri
 - **[dew](https://github.com/TattvaOrg/dew)** - Liquid glass desktop shell for Lniri
+- **[monatra](https://github.com/TattvaOrg/monatra)** - Mulit-screen manager for lniri and niri.
 - **[agility-shell](https://github.com/TattvaOrg/agility-shell)** - Lightweight, customizable desktop shell for Wayland
 - **[Bubble](https://github.com/TattvaOrg/Bubble)** - Lightweight Qt6/QML file manager
 - **[Awe](https://github.com/TattvaOrg/Awe)** - Material theme-based widgets for the Linux desktop
